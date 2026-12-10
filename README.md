@@ -14,9 +14,5 @@ A machine learning-based system designed to analyze credit transaction data, pre
 - `synthetic_fraud_dataset.csv`: Dataset used for training and validation.
 - `artifacts.joblib`: Serialized trained model and preprocessors.
 
-## 🛠️ Setup & Installation
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/YOUR_USERNAME/credit-transaction-risk-scoring.git](https://github.com/YOUR_USERNAME/credit-transaction-risk-scoring.git)
-   cd credit-transaction-risk-scoring
+## Link
+https://credit-transaction-risk-scoring-wyazpfnjrn8opd4vbtsl2f.streamlit.app/
