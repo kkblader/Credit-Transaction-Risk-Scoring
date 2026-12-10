@@ -2,9 +2,9 @@ from pathlib import Path
 import joblib
 import pandas as pd
 
-ARTIFACTS_PATH = Path(r"C:\p\projects\Credit  Transaction Risk Scoring\artifacts.joblib")
+BASE_DIR = Path(__file__).resolve().parent
+ARTIFACTS_PATH = BASE_DIR / "artifacts.joblib"
 pipeline = joblib.load(ARTIFACTS_PATH)
-
 
 def generate_rule_based_audit(tx_dict: dict) -> str:
     reasons = []
